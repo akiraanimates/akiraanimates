@@ -1,6 +1,6 @@
 ## Hello
 
-if you would like to use my music, please make sure to give credits if used for commercial uses.</br>
+if you would like to use any music from the Artist's Lounge OST, please provide proper credits to the original creators.</br>
 all music is made by akira_animates, with some of them being collaborations with DriedFruitOni and ananas.</br>
 ALL MUSIC made with musescore and FL studio.</br>
 if you would like to be part of the project, please fill the form in the official artist's lounge website and fill the form.</br>
